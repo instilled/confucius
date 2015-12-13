@@ -1,0 +1,8 @@
+(ns ^{:author "instilled"
+      :doc "Tools for working with configuration maps."}
+    confucius.ext.all
+  (:require
+   [confucius.ext.json]
+   [confucius.ext.yaml]))
+
+;; tagging
